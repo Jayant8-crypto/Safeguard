@@ -1,0 +1,3 @@
+<resources>
+    <string name="service_description">Detects when a selected social app opens and returns you to Home when your own restriction is active. Does not read screen content or send data. Disable anytime in Accessibility settings.</string>
+</resources>
